@@ -1,7 +1,7 @@
 Welcome to the py-linear-regression-analysis wiki!
 
 
-# Anaconda
+## Anaconda
 ```sh
 choco install anaconda3
 ```
