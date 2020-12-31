@@ -15,7 +15,10 @@ conda create -n myenv python=3.7 pandas jupyter seaborn scikit-learn keras tenso
 ```
 
 To activate this environment, use
+```sh
 $ conda activate myenv
-
+```
 To deactivate an active environment, use
+```sh
 $ conda deactivate
+```
