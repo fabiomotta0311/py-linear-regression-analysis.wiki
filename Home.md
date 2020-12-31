@@ -2,7 +2,9 @@ Welcome to the py-linear-regression-analysis wiki!
 
 
 # Anaconda
-**choco install anaconda3**
+```sh
+choco install anaconda3
+```
 <li> https://chocolatey.org/packages/anaconda3
 https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html
 
